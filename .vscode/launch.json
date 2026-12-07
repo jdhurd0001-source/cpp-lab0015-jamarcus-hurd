@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/jamarcushurd/cpp-lab0015-jamarcus-hurd",
+      "program": "/Users/jamarcushurd/cpp-lab0015-jamarcus-hurd/build/Debug/outDebug"
+    }
+  ]
+}

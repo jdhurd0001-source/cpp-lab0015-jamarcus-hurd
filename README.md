@@ -16,5 +16,5 @@ Students must implement:
 - path detection and shortest path computation;
 - an analysis of traversal and graph complexity.
 
-## Important note
-The starter project intentionally leaves the core graph logic unimplemented so students must complete the actual graph algorithms and verify behavior with tests.
+## Implementation
+The graph implementation provides vertex and edge management, BFS and DFS traversal, connectivity checks, and weighted shortest-path calculations. Run `make test` to build and execute the Catch2 test suite.
